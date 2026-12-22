@@ -1,26 +1,28 @@
-# Smart Expense Tracker
+# Pace
 
-A modern expense tracking application built with React, TypeScript, and Vite.
+Pace is a responsive personal expense tracker built with React, TypeScript, and Vite. It gives you a clear monthly overview, lets you record income and expenses, and helps you compare spending with category budgets.
 
 ## Features
 
-- Track income and expenses
-- Dashboard
-- Transaction history
-- Charts and analytics
-- Responsive design
+- Monthly income, spending, and remaining budget summary
+- Add expenses and income with a category and date
+- Search and filter transactions
+- Category budget progress and spending insights
+- Download transaction history as CSV
+- Responsive desktop and mobile layouts
+- Browser storage for demo transactions
 
-## Tech Stack
+## Run locally
 
-- React
-- TypeScript
-- Vite
-- CSS
+\`\`\`bash
+npm install
+npm run dev
+\`\`\`
 
-## Status
+## Deploy
 
-🚧 Currently under development.
+GitHub Actions builds this Vite app and publishes the \`dist\` folder to GitHub Pages when changes are pushed to \`main\`.
 
-## Author
+## Demo data
 
-CODING CLAW
+The app starts with sample transactions. New entries are stored in local browser storage. This demo has no account system, server, or bank connection.
