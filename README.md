@@ -17,13 +17,11 @@ A calm, responsive personal finance dashboard for tracking income, expenses, and
 
 ## Run locally
 
-The Vite app is in the \`smart-expense-tracker/\` directory.
+From the repository root:
 
-\`\`\`bash
-cd smart-expense-tracker
-npm install
-npm run dev
-\`\`\`
+1. `cd smart-expense-tracker`
+2. `npm install`
+3. `npm run dev`
 
 ## Data and privacy
 
